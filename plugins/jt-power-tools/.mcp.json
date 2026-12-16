@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jobtread": {
+      "type": "http",
+      "url": "https://mcp.jtpowertools.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "jt-power-tools",
+  "description": "JT Power Tools for Claude: skills that show Claude how to work safely in your JobTread account.",
+  "owner": { "name": "JT Power Tools", "url": "https://jtpowertools.com" },
+  "plugins": [
+    {
+      "name": "jt-power-tools",
+      "source": "./plugins/jt-power-tools",
+      "version": "0.2.0",
+      "description": "Work in your JobTread account from Claude: jobs, budgets, schedules, documents and messages, with skills that show Claude how to use each tool safely."
+    }
+  ]
+}
