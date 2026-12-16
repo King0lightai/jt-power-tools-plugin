@@ -1,8 +1,10 @@
 {
   "name": "jt-power-tools",
   "displayName": "JT Power Tools",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Work in your JobTread account from Claude: jobs, budgets, schedules, documents and messages, with skills that show Claude how to use each tool safely.",
   "author": { "name": "JT Power Tools", "url": "https://jtpowertools.com" },
-  "license": "UNLICENSED"
+  "license": "UNLICENSED",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://jtpowertools.com/privacy/"
 }
