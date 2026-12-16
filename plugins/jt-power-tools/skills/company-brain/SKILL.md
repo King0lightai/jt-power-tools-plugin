@@ -32,6 +32,10 @@ Key levels: a read key can `tree`, `read` and `search`. `propose` needs a key th
 
 After `propose`, give the user the `reviewUrl` and say the change waits for a person to approve it. Don't say it is done.
 
+## Deep Dive questions
+
+If a Deep Dive has run, the "01 Who we are" folder holds the newest "Open questions from Deep Dive <date>" file (the date is the run's). `read` it and work its questions with the person, one at a time, and `propose` each answer into the brain as the person gives it.
+
 ## Tidy loose files
 
 If asked to tidy up: `tree`, then find files sitting at the root that belong in an existing folder. Show the user the list. For each file they agree to, `propose` a move to the matching folder with a one-line `note`. One proposal per file.
