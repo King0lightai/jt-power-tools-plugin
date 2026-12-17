@@ -5,6 +5,11 @@ JT Power Tools connector and a set of skills that show Claude how to work in
 your JobTread account: check a budget line before changing it, show you every
 change before it is made, and ask before anything reaches a customer or a Vendor.
 
+The connector reads and changes your JobTread account: its tools can send documents
+and messages, delete records, record payments (it never moves money) and change
+customer and Vendor access. The plugin's README, in `plugins/jt-power-tools/`, names
+each tool and what asks you to confirm.
+
 You need a JT Power Tools plan that includes AI connections (Power User or
 above). Installing the plugin connects nothing by itself: you still sign in, and the same key levels and roles
 apply. The skills are plain text and hold no keys.

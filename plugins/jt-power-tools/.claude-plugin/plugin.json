@@ -2,8 +2,13 @@
   "name": "jt-power-tools",
   "displayName": "JT Power Tools",
   "version": "0.2.3",
-  "description": "Work in your JobTread account from Claude: jobs, budgets, schedules, documents and messages, with skills that show Claude how to use each tool safely.",
-  "author": { "name": "JT Power Tools", "url": "https://jtpowertools.com" },
+  "description": "Read and change your JobTread account from Claude, with skills for using each tool safely. The README says what the tools can send, publish, delete, pay and change access to.",
+  "author": {
+    "name": "JT Power Tools",
+    "url": "https://jtpowertools.com"
+  },
+  "homepage": "https://jtpowertools.com",
+  "repository": "https://github.com/King0lightai/jt-power-tools-plugin",
   "license": "UNLICENSED",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://jtpowertools.com/privacy/"
