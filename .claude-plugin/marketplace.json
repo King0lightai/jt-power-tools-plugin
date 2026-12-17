@@ -9,7 +9,7 @@
     {
       "name": "jt-power-tools",
       "source": "./plugins/jt-power-tools",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "description": "Read and change your JobTread account from Claude, with skills for using each tool safely. The README says what the tools can send, publish, delete, pay and change access to."
     }
   ]
