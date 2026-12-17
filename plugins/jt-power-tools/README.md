@@ -15,7 +15,7 @@ The connector reads your JobTread account, and it can also change it. Besides cr
 - **Delete.** Most write tools can delete what they manage: jobs and job areas, tasks, budget lines, groups and selections, documents, document templates and selection assignments, payments, comments, daily logs, time entries, contacts, customer and Vendor accounts, locations, files, file tags and plans, cost codes, cost types, units, cost group templates, custom fields, task types and task templates, forms and form submissions, dashboards and data views, workflows, webhooks and team notebook pages. `jt_catalog_write` can re-link a template row, which deletes the old row after making its copy. `jt_org_profile` removes profile records and files. `jt_bills_inbox` can reject an emailed bill, and `jt_email` can replace a job's email address so the old one stops working. `jt_code_undo` reverses a script's changes, deleting what it created.
 - **Pay.** `jt_document_write` records payments on invoices and bills and links or unlinks them. It only records a payment in JobTread: it never moves money, charges a card or pays anyone. `jt_bills_inbox` approves an emailed bill into JobTread.
 - **Change access.** `jt_contact_write` gives or takes away a customer's or Vendor's access to a job, document, file, comment or daily log in JobTread's customer and Vendor portals. `jt_document_write` adds and removes a document's recipients. `jt_email` turns a job's inbound email address on or off and changes its name, and `jt_bills_inbox` adds approved bill senders. `jt_files` can make a signed link that lets a JobTread query run later without signing in.
-- **Delegate.** On Assistant plans, `jt_agent` hands a task to the Power Tools assistant, which uses these same tools on your behalf. `jt_code` runs a short script that calls these tools; a change made inside a script is only previewed until you approve it.
+- **Ask the assistant.** On Assistant plans, `jt_agent` asks the Power Tools assistant to do a task in JobTread. `jt_code` runs a short script that calls these tools; a change made inside a script is only previewed until you approve it.
 
 **What keeps this in check:**
 
@@ -27,8 +27,8 @@ The connector reads your JobTread account, and it can also change it. Besides cr
 
 ## Getting started
 
-1. Install the plugin. In Claude Code: `/plugin install jt-power-tools --marketplace King0lightai/jt-power-tools-plugin`
-2. Open its Connectors tab and connect **JT Power Tools**. Sign in with your JT Power Tools account and pick your JobTread company. In Claude Code, run `/mcp` and sign in to `jobtread`.
+1. Find JT Power Tools in Claude's plugin directory.
+2. Open its Connectors tab and connect **JT Power Tools**. Sign in with your JT Power Tools account and pick your JobTread company.
 3. Ask Claude something about a job.
 
 You need a JT Power Tools plan that includes AI connections (Power User or above). What Claude can do is set by your company admin's AI key level and, when you connect with your own JobTread sign-in, by your JobTread role.
