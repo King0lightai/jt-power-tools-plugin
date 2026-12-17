@@ -28,6 +28,8 @@ Every change is a `propose` that a person approves in the portal. You can't appl
 
 Put a one-line reason in each `note`. Documents (PDF, Word and the like) can be moved or deleted, but not edited by proposal. If the file changed since you read it, read it again and re-propose.
 
+Tag each file you create or edit with a front-matter line `areas` (a comma-separated list, at most 8), using only these JobTread areas: Customers & leads, Jobs, Estimates & budgets, Proposals & contracts, Selections, Change orders, Schedule & tasks, Daily logs, Purchase orders, Vendors, Bills & expenses, Invoices & payments, Time tracking, Files & photos, Messages, Catalog & cost codes, Templates, Workflows & automations, Reports & dashboards, Settings & setup, Systems & integrations. `tree` shows each file's `areas`; pass `area` to `tree` or `search` to see only files under one area.
+
 Key levels: a read key can `tree`, `read` and `search`. `propose` needs a key that can write. Proposing a delete needs a key that can delete. If the key falls short, say which level it needs.
 
 After `propose`, give the user the `reviewUrl` and say the change waits for a person to approve it. Don't say it is done.
